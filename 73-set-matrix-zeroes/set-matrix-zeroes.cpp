@@ -14,8 +14,8 @@ public:
                 iscol=true;
             }
         }
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
+        for (int i = 1; i < n; i++) {
+            for (int j = 1; j < m; j++) {
                 if (nums[i][j] == 0) {
                     nums[0][j] = 0;
                     nums[i][0] = 0;

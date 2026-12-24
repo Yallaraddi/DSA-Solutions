@@ -2,14 +2,15 @@ class Solution {
 public:
     void rotate(vector<vector<int>>& m) {
         int n=m.size();
-        vector<vector<int>> ans;
         for(int i=0;i<n;i++){
-            vector<int> arr;
-            for(int j=n-1;j>=0;j--){
-                arr.push_back(m[j][i]);
+            for(int j=i;j<n;j++){
+                swap(m[i][j],m[j][i]);
             }
-            ans.push_back(arr);
         }
-        m=ans;
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n/2;j++){
+                swap(m[i][j],m[i][n-j-1]);
+            }
+        }
     }
 };
